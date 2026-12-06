@@ -1,42 +1,7 @@
 {
   "username": "joseorteha",
-  "generated_at": "2026-12-05T15:38:22.465542+00:00",
+  "generated_at": "2026-12-06T15:39:58.919010+00:00",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 27,
-      "level": 2
-    },
-    {
-      "date": "2025-12-02",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 16,
-      "level": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1854,13 +1819,18 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
   ],
-  "total": 2652,
-  "longest_streak": 61,
-  "current_streak": 61,
+  "total": 2607,
+  "longest_streak": 62,
+  "current_streak": 62,
   "max_day": {
     "count": 156,
     "date": "2026-03-19"
